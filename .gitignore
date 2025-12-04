@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 虚拟环境
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 环境变量
+.env
+
+# 日志
+logs/
+*.log
+
+# 数据文件
+data/documents/*
+data/transcripts/*
+data/mappings/*.db
+!data/documents/.gitkeep
+!data/transcripts/.gitkeep
+!data/mappings/.gitkeep
+
+# 临时文件
+*.tmp
+*.temp
+.DS_Store
+

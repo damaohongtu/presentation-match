@@ -1,0 +1,6 @@
+---
+alwaysApply: true
+---
+1. 技术栈采用 DeepSeek
+2. 代码结构必须规范
+3. 采用pydantic进行配置管理，使用loguru打印日志
